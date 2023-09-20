@@ -16,11 +16,9 @@
 
 ## People
 
-- [Andy Matuschak](https://andymatuschak.org/) - A software engineer, designer and researcher working on technologies that expand what people can think and do.
+- [Marieke Lydia Kuijjer](https://www.kuijjerlab.org/) - A researcher working on developing computational frameworks that place genomic data into the context of gene regulatory networks and on exploring how these networks influence complex disease, with a main focus on cancer.
+-
 
-## Communities
-
-- [Awesome Knowledge Management Discord Server](https://discord.gg/XPNeDSQE2j) - A Discord server discussing knowledge management tools and concepts.
 
 ## Articles
 
@@ -39,4 +37,4 @@
 
 ## Up and Coming
 
-- [Sweet_plus](https://github.com/rusher321/SWEET_plus) - (last updated: **July 12, 2020**).
+- [Sweet_plus](https://github.com/rusher321/SWEET_plus) - Intergrated SIN methods; Multi-omics SIN.
