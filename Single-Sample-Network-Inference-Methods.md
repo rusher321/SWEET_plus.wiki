@@ -24,17 +24,12 @@
 
 ## Articles
 
-- [It's Not You - It's Your Knowledge Base](https://www.kevinslin.com/notes/e1455752-b052-4212-ac6e-cc054659f2bb.html)
+- [Estimating Sample-Specific Regulatory Networks](https://www.sciencedirect.com/science/article/pii/S2589004219300872)
 
 ## Platforms, Applications and Tools
 
-- [Contextualise](https://contextualise.dev/) - A tool particularly suited for organising information-heavy projects and activities consisting of unstructured and widely diverse data and information resources &mdash; structured thought.
+- [lionessR](https://github.com/kuijjerlab/lionessR) - An R package for single sample network reconstruction.LIONESS, or Linear Interpolation to Obtain Network Estimates for Single Samples. 
 
 ## Up and Coming
 
-- [Hypernote](https://hypernote.io/) - A text-first, always-ready, two-way-linked online notebook; currently in private beta (last updated: **July 12, 2020**).
-- [Rumin (Beta)](https://getrumin.com/) - A tool to visually organise online content (last updated: **October 18, 2020**).
-- [Athens](https://www.athensresearch.org/) - Open-source tool to link thoughts, reference key observations, and network your knowledge using a user-friendly outliner and knowledge graph (last updated: **July 26, 2021**).
-- [Mem](https://get.mem.ai/) - Notetaking with powerful search features (last updated: **December 15, 2021**).
-- [Reflect](https://reflect.app/) - Personal knowledge graph (last updated: **December 15, 2021**).
-- [Heptabase](https://heptabase.com/) - A note-taking tool for visual learning (last updated: **January 16, 2022**).
+- [Sweet_plus](https://github.com/rusher321/SWEET_plus) - (last updated: **July 12, 2020**).
