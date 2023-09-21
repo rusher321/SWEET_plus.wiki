@@ -17,7 +17,7 @@
 ## People
 
 - [Marieke Lydia Kuijjer](https://www.kuijjerlab.org/) - A researcher working on developing computational frameworks that place genomic data into the context of gene regulatory networks and on exploring how these networks influence complex disease, with a main focus on cancer.
--
+- [Luonan Chen](https://scholar.google.com/citations?hl=zh-CN&user=Uoqv8rkAAAAJ&view_op=list_works&sortby=pubdate) - A researcher working on network biomarker for quantifying the regular state of biological systems, and dynamic network biomarker for quantifying the critical state of biological systems.
 
 
 ## Articles
@@ -38,3 +38,8 @@
 ## Up and Coming
 
 - [Sweet_plus](https://github.com/rusher321/SWEET_plus) - Intergrated SIN methods; Multi-omics SIN.
+- Welcome to join us 
+
+## Professional vocabulary
+- *Aggregate network*: a single estimate for the likelihood of each interaction, or “edge,” in the network.
+- 
