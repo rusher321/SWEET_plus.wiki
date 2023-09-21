@@ -26,7 +26,7 @@
 - [SWEET: a single-sample network inference method for deciphering individual features in disease](https://academic.oup.com/bib/article/24/2/bbad032/7017366?login=true)
 - [Evaluation of Single Sample Network Inference Methods for Metabolomics-Based Systems Medicine](https://pubs.acs.org/doi/10.1021/acs.jproteome.0c00696)
 - [Evaluation of single-sample network inference methods for precision oncology](https://www.biorxiv.org/content/10.1101/2023.07.11.548508v1)
-- [A randomized controlled trial for response of microbiome network to exercise and diet intervention in patients with nonalcoholic fatty liver disease](https://www.nature.com/articles/s41467-022-29968-0#Sec2) -this article provides a single-network inference base [Sparcc frame](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002687) using microbiome data.
+- [A randomized controlled trial for response of microbiome network to exercise and diet intervention in patients with nonalcoholic fatty liver disease](https://www.nature.com/articles/s41467-022-29968-0#Sec2) -this article provides a single-network inference based on [Sparcc frame](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002687) using microbiome data.
 
 ## Platforms, Applications and Tools
 
