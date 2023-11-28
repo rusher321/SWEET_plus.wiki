@@ -38,6 +38,7 @@
 ## Up and Coming
 
 - [Sweet_plus](https://github.com/rusher321/SWEET_plus) - Intergrated SIN methods; Multi-omics SIN.
+- [microSIN] - Integrated SIN method and application of SIN method on microbiome.
 - Welcome to join us 
 
 ## Professional vocabulary
